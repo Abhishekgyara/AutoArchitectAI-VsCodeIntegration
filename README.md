@@ -1,71 +1,108 @@
-# autoarchitect-ai README
+# 🏗️ AutoArchitect AI
 
-This is the README for your extension "autoarchitect-ai". After writing up a brief description, we recommend including the following sections.
+## 📖 Overview
 
-## Features
+AutoArchitect AI is a powerful VS Code extension that transforms your codebase into an intelligent, analyzable repository. It combines local LLM capabilities with advanced code parsing to provide deep insights into your project's architecture, code quality, and structure.
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+### ✨ Key Features
 
-For example if there is an image subfolder under your extension project workspace:
+- **🔍 Intelligent Repository Indexing** - Scans and parses your entire codebase
+- **📊 Visual Analytics Dashboard** - Interactive charts and graphs of your project
+- **🤖 AI-Powered Analysis** - Local LLM integration for intelligent insights
+- **📁 Smart Folder Navigation** - Tree view with complexity visualization
+- **🔎 Advanced Search** - Fuzzy search with file type and complexity filters
+- **📈 Code Quality Metrics** - Complexity scoring, bug detection, quality analysis
+- **📄 Multi-Format Export** - PDF, Markdown, and JSON reports
+- **💬 Interactive Chat** - Ask questions about your codebase
 
-\!\[feature X\]\(images/feature-x.png\)
+## 🚀 Quick Start
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+### Prerequisites
 
-## Requirements
+- **VS Code** version 1.85.0 or higher
+- **Node.js** 18.x or higher
+- **Ollama** (for AI features) - [Download here](https://ollama.com/)
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+### Installation
 
-## Extension Settings
+#### From VS Code Marketplace (Coming Soon)
+bash
+ext install autoarchitect-ai
+From Source
+bash
+# Clone the repository
+git clone https://github.com/yourusername/autoarchitect-ai.git
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
+# Navigate to project directory
+cd autoarchitect-ai
 
-For example:
+# Install dependencies
+npm install
 
-This extension contributes the following settings:
+# Compile the extension
+npm run compile
 
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
+# Press F5 to launch Extension Development Host
 
-## Known Issues
 
-Calling out known issues can help limit users opening duplicate issues against your extension.
+# Install Ollama from https://ollama.com
 
-## Release Notes
+# Pull a model (recommended for code)
+ollama pull qwen2.5-coder:7b
 
-Users appreciate release notes as you update your extension.
+# Or use smaller model for faster response
+ollama pull tinyllama
 
-### 1.0.0
+# Start Ollama service
+ollama serve
 
-Initial release of ...
 
-### 1.0.1
 
-Fixed issue #.
+1. Index Your Repository
 
-### 1.1.0
+Press Ctrl+Shift+P and run:  AutoArchitect AI: Index Repository
 
-Added features X, Y, and Z.
+2. Open the Dashboard
 
----
+Press Ctrl+Shift+P and run:  AutoArchitect AI: Show Enhanced Dashboard
 
-## Following extension guidelines
+The dashboard provides:
 
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
+Statistics Cards - Total files, quality score, complexity, bug risk
 
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
+File Type Charts - Visual distribution of file types
 
-## Working with Markdown
+Folder Tree - Navigate your project structure
 
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
+Complexity Heatmap - Color-coded file complexity
 
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
+Quality Dashboard - Functions, classes, LOC, comment ratio
 
-## For more information
+Explore Files
+Complexity badges show at a glance (🟢 Low, 🟡 Medium, 🔴 High)
 
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
+3. AI Chat
 
-**Enjoy!**
+AutoArchitect AI: Open Intelligent Chat
+
+"What APIs are defined in this project?"
+
+"Show me all service classes"
+
+"Analyze code quality and suggest improvements"
+
+"Generate tests for auth.py"
+
+📊 Supported File Types
+Language	Extensions
+TypeScript	.ts, .tsx
+JavaScript	.js, .jsx
+Python	.py
+Java	.java
+Go	.go
+Rust	.rs
+PHP	.php
+C/C++	.c, .cpp, .h, .hpp
+C#	.cs
+Web	.html, .css, .scss
+Config	.json, .yml, .yaml, .xml
